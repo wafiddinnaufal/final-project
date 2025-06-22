@@ -73,7 +73,8 @@ function sayHello(name) {
           </a>
         </li>
         <li><a>Settings</a></li>
-        <li><a>Logout</a></li>
+        <li><a onClick={() => alert('Yakin ingin keluar?')}>Logout</a>
+          </li>
       </ul>
     </div>
 
