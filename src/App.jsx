@@ -78,7 +78,7 @@ function App() {
 
       </ul>
     </div>
-    <a className="btn btn-ghost text-xl">Wafi TV</a>
+    <a className="btn btn-ghost text-xl">Otomotif</a>
   </div>
   <div className="navbar-center hidden lg:flex">
     <ul className="menu menu-horizontal px-1">
@@ -121,8 +121,42 @@ function App() {
 </div>
 {/* akhir navbar */}
 
+{/* mulai carousel */}
+<div className="carousel w-full">
+  <div id="item1" className="carousel-item w-full">
+    <img
+      src="https://s3-id-jkt-1.kilatstorage.id/fastnlow/2017/12/Evolusi-Sang-Godzilla-Dari-Masa-ke-Masa.jpg"
+      className="w-full h-115" />
+  </div>
+  <div id="item2" className="carousel-item w-full">
+    <img
+      src="https://cdn.displate.com/artwork/640x460/2023-12-25/73058ca6e5b12e0088af7faaced322b8_156568eba90b2b2e3f3c068399f02c4a.jpg"
+      className="w-full h-115" />
+  </div>
+  <div id="item3" className="carousel-item w-full">
+    <img
+      src="https://cdn.displate.com/artwork/1200x857/2024-07-14/0629136f58fd11db0dfc9281247606e3_acd2ac3bda70aa8a23e1584193d1dcf0.jpg"
+      className="w-full h-115" />
+  </div>
+  <div id="item4" className="carousel-item w-full">
+    <img
+      src="https://i.pinimg.com/1200x/3d/a6/94/3da694529bc6aa8728e7086ed9d37152.jpg"
+      className="w-full h-115" />
+  </div>
+</div>
+<div className="flex w-full justify-center gap-2 py-2">
+  <a href="#item1" className="btn btn-xs">1</a>
+  <a href="#item2" className="btn btn-xs">2</a>
+  <a href="#item3" className="btn btn-xs">3</a>
+  <a href="#item4" className="btn btn-xs">4</a>
+</div>
 
-      <main style={{ display: 'flex', gap: '10px'}}>
+{/* akhir carousel */}
+
+
+
+
+      {/* <main style={{ display: 'flex', gap: '10px'}}>
         {data.map((el) => (
           <Profile 
           key={el.name + el.author}
@@ -135,7 +169,7 @@ function App() {
 
         
      
-      </main>
+      </main> */}
 
 <main className="flex flex-col gap-[20px] justify-center items-center h-[500px]">
   <div>
